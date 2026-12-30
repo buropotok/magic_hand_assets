@@ -8,6 +8,30 @@
       "bytes": 232480,
       "sha256": "abd3b61c9366ade8671c5060fe962982599948d366a56c5c6388dbbaec62f226",
       "published_at": "2026-12-30T15:10:00Z"
+    },
+    {
+      "schema": 1,
+      "asset_type": "vegetation_lod4",
+      "version": "spruce-spire-v1",
+      "bytes": 174468,
+      "sha256": "27b60b7205bd8de722658c96b2cc08d3dd355a31cbc318cd9f355226665ea927",
+      "published_at": "2026-12-30T17:48:00Z"
+    },
+    {
+      "schema": 1,
+      "asset_type": "vegetation_lod4",
+      "version": "spruce-wild-v1",
+      "bytes": 167716,
+      "sha256": "fe0a1c9cabf668f13d47f21a9f29da0530a90b6aa1d854fdf6ab3aefbc45e872",
+      "published_at": "2026-12-30T17:48:00Z"
+    },
+    {
+      "schema": 1,
+      "asset_type": "vegetation_lod4",
+      "version": "spruce-cushion-v1",
+      "bytes": 175588,
+      "sha256": "84586b2758ad071a4d47cde20890d9bcd2fe6f8d3ccaf74443947542ef14878e",
+      "published_at": "2026-12-30T17:48:00Z"
     }
   ]
 }
