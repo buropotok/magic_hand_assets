@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "packs": [
+    {
+      "schema": 1,
+      "asset_type": "vegetation_lod4",
+      "version": "spruce-public-7a3d932f6210-1",
+      "bytes": 232480,
+      "sha256": "abd3b61c9366ade8671c5060fe962982599948d366a56c5c6388dbbaec62f226",
+      "published_at": "2026-12-30T15:10:00Z"
+    }
+  ]
+}
