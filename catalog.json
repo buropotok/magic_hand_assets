@@ -56,6 +56,14 @@
       "bytes": 875236,
       "sha256": "d98ea8b5002aa0fb1841d242aa0ca4479e5b8bee72d3e12da903210d4b2d29ed",
       "published_at": "2026-12-30T20:13:37Z"
+    },
+    {
+      "schema": 1,
+      "asset_type": "vegetation_lod4",
+      "version": "spruce-feather-optimized-v4",
+      "bytes": 352960,
+      "sha256": "081d7e19c610121e644c13b635c12d0dbf7c611c7ecfa64a03f5485678442118",
+      "published_at": "2026-12-30T21:11:55Z"
     }
   ]
 }
