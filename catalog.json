@@ -72,6 +72,14 @@
       "bytes": 1770240,
       "sha256": "ca5702a6978e10764e84a000e83283d6c82d63475ccbed07915e6004e5f89d20",
       "published_at": "2026-12-31T00:43:31Z"
+    },
+    {
+      "schema": 1,
+      "asset_type": "vegetation_depth512",
+      "version": "spruce-feather-depth512-v6",
+      "bytes": 2948708,
+      "sha256": "eb4da172e4d2dd9945e8180b7376984d4929c605a07975084edcf5de09ca0b1e",
+      "published_at": "2026-12-31T01:16:46Z"
     }
   ]
 }
