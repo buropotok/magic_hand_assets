@@ -64,6 +64,14 @@
       "bytes": 352960,
       "sha256": "081d7e19c610121e644c13b635c12d0dbf7c611c7ecfa64a03f5485678442118",
       "published_at": "2026-12-30T21:11:55Z"
+    },
+    {
+      "schema": 1,
+      "asset_type": "vegetation_lod4",
+      "version": "spruce-feather-impostor48-v5",
+      "bytes": 1770240,
+      "sha256": "ca5702a6978e10764e84a000e83283d6c82d63475ccbed07915e6004e5f89d20",
+      "published_at": "2026-12-31T00:43:31Z"
     }
   ]
 }
